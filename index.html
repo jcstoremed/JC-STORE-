@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>JC STORE</title>
 
 <style>
@@ -11,7 +12,7 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial, sans-serif;
+font-family:Arial,sans-serif;
 }
 
 body{
@@ -23,15 +24,21 @@ header{
 background:black;
 padding:20px;
 text-align:center;
+border-bottom:2px solid #d4af37;
 }
 
 header h1{
 color:#d4af37;
-font-size:40px;
+font-size:42px;
+}
+
+header p{
+margin-top:10px;
+color:#ccc;
 }
 
 .hero{
-padding:80px 20px;
+padding:60px 20px;
 text-align:center;
 }
 
@@ -41,7 +48,6 @@ margin-bottom:15px;
 }
 
 .hero p{
-font-size:18px;
 color:#ccc;
 }
 
@@ -57,35 +63,50 @@ font-weight:bold;
 }
 
 .catalogo{
-padding:50px 20px;
+padding:30px;
 }
 
-.catalogo h2{
-text-align:center;
+.categoria{
+margin:40px 0 20px;
 color:#d4af37;
-margin-bottom:30px;
+font-size:30px;
+text-align:center;
 }
 
 .grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
 }
 
 .card{
 background:#1f1f1f;
-padding:20px;
 border-radius:15px;
+overflow:hidden;
+padding:15px;
 text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:10px;
 }
 
 .card h3{
+margin:15px 0 10px;
 color:#d4af37;
-margin-bottom:10px;
 }
 
-.card p{
-margin-bottom:10px;
+.disponible{
+color:#2ecc71;
+margin:10px 0;
 }
 
 .btn{
@@ -95,96 +116,141 @@ color:white;
 padding:10px 20px;
 text-decoration:none;
 border-radius:6px;
+margin-top:10px;
 }
 
 footer{
 background:black;
-padding:20px;
+padding:25px;
 text-align:center;
-margin-top:40px;
+margin-top:50px;
 }
 
 </style>
+
 </head>
 
 <body>
 
 <header>
-<h1> JC STORE</h1>
+<h1>⌚ JC STORE</h1>
 <p>Elegancia y estilo en cada segundo</p>
 </header>
 
 <section class="hero">
+
 <h2>Catálogo de Relojes</h2>
-<p>Encuentra el reloj perfecto para cualquier ocasión.</p>
+
+<p>
+Encuentra el reloj perfecto para cualquier ocasión.
+</p>
 
 <a class="whatsapp"
 href="https://wa.me/573103650653">
 Contactar por WhatsApp
 </a>
+
 </section>
 
 <section class="catalogo">
 
-<h2>Nuestros Productos</h2>
+<h2 class="categoria">Rolex Style</h2>
 
 <div class="grid">
 
 <div class="card">
+<img src="rs001-1.jpeg">
 <h3>RS-001</h3>
 <p>Rolex Submariner Style Gold Blue</p>
-<a class="btn" href="https://wa.me/573103650653">
-Consultar
-</a>
+<p class="disponible">✅ Disponible</p>
 </div>
 
 <div class="card">
+<img src="rs002-3.jpeg">
 <h3>RS-002</h3>
 <p>Rolex Submariner Style Black Steel</p>
-<a class="btn" href="https://wa.me/573103650653">
-Consultar
-</a>
+<p class="disponible">✅ Disponible</p>
 </div>
 
 <div class="card">
-
-<img src="rs003-3.jpeg"
-style="width:100%;height:260px;object-fit:cover;border-radius:10px;">
-  
+<img src="rs003-3.jpeg">
 <h3>RS-003</h3>
-
 <p>Rolex Submariner Style Green Gold</p>
-
-<p style="color:#2ecc71;">
-✅ Disponible
-</p>
-
-<p style="color:#d4af37;font-size:22px;">
-$79.900
-</p>
-
-  
-<a class="btn"
-href="https://wa.me/573103650653?text=Hola,%20estoy%20interesado%20en%20la%20referencia%20RS-003">
-Consultar
-</a>
+<p class="disponible">✅ Disponible</p>
+</div>
 
 </div>
 
+<h2 class="categoria">Richard Mille Style</h2>
+
+<div class="grid">
+
 <div class="card">
+<img src="rm001-1.jpeg">
 <h3>RM-001</h3>
 <p>Richard Mille Style Rose Gold Black</p>
-<a class="btn" href="https://wa.me/573103650653">
-Consultar
-</a>
+<p class="disponible">✅ Disponible</p>
 </div>
 
 <div class="card">
+<img src="rm002-1.jpeg">
 <h3>RM-002</h3>
 <p>Richard Mille Style Black White Gold</p>
-<a class="btn" href="https://wa.me/573103650653">
-Consultar
-</a>
+<p class="disponible">✅ Disponible</p>
+</div>
+
+</div>
+
+<h2 class="categoria">Casio Style</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="cs001-1.jpeg">
+<h3>CS-001</h3>
+<p>Casio Classic Style Blue Steel</p>
+<p class="disponible">✅ Disponible</p>
+</div>
+
+<div class="card">
+<img src="cs002-3.jpeg">
+<h3>CS-002</h3>
+<p>Casio Classic Style Black Steel</p>
+<p class="disponible">✅ Disponible</p>
+</div>
+
+<div class="card">
+<img src="cs003-1.jpeg">
+<h3>CS-003</h3>
+<p>Casio Classic Style Silver Steel</p>
+<p class="disponible">✅ Disponible</p>
+</div>
+
+</div>
+
+<h2 class="categoria">Invicta Style</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="in001-1.jpeg">
+<h3>IN-001</h3>
+<p>Invicta Chronograph Style Rose Gold White</p>
+<p class="disponible">✅ Disponible</p>
+</div>
+
+<div class="card">
+<img src="in002-1.jpeg">
+<h3>IN-002</h3>
+<p>Invicta Chronograph Style Black Rose Gold</p>
+<p class="disponible">✅ Disponible</p>
+</div>
+
+<div class="card">
+<img src="in003-1.jpeg">
+<h3>IN-003</h3>
+<p>Invicta Chronograph Style Black Silver</p>
+<p class="disponible">✅ Disponible</p>
 </div>
 
 </div>
@@ -192,8 +258,11 @@ Consultar
 </section>
 
 <footer>
+
 <p>📱 WhatsApp: 310 365 0653</p>
+
 <p>© 2026 JC STORE</p>
+
 </footer>
 
 </body>
